@@ -1,4 +1,4 @@
-#Journal Notes
+# Journal Notes
 
 {% include navigation.html %}
 
